@@ -39,3 +39,6 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 - `src/main/java/com/example/cyber`: código fuente Java organizado por capas.
 - `src/main/resources/com/example/cyber`: archivos de interfaz `.fxml`.
 - `cyber.sql`: script de base de datos relacional para MySQL.
+
+## Defensa y presentación
+- Demostración del flujo completo: conexión MySQL, listado/creación/edición/eliminación de servicios y clientes, y verificación de integridad de datos.
