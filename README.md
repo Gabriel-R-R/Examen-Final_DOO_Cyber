@@ -12,3 +12,7 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 ## Base de datos y ejecución
 - Importar `cyber.sql` en MySQL y configurar la conexión en `ConexionBD`.
 - Ejecutar la aplicación JavaFX con `mvn javafx:run` o desde `Launcher` / `HelloApplication`.
+
+## Modelo y operaciones principales
+- Entidades de servicio y sesiones (`Servicio`, `SesionPC`, `SesionConsola`, `Impresion`, `ConTiempo`) y gestión de `Cliente`.
+- Operaciones CRUD y consulta de existencia de código mediante `ServicioDAO` / `ServicioDAOMySQL`, `ClienteDAO` / `ClienteDAOMySQL` y `CyberRepository`.
