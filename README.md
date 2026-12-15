@@ -2,9 +2,8 @@
 
 ## 1. Datos generales del proyecto
 
-* **Asignatura / Sección:** DSY1102 — Programación Orientada a Objetos
+* **Asignatura / Sección:** DSY1102 — Desarrollo orientado a objetos
 * **Integrante:** Gabriel Ruz
-* **Repositorio GitHub:** https://github.com/Gabriel-R-R/Examen-Final_DOO_Cyber
 
 ## 2. Descripción del caso de negocio
 
