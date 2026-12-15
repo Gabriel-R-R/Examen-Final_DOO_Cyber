@@ -26,3 +26,7 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 - Encapsulamiento de atributos y validación de datos en el modelo y controladores.
 - Herencia y especialización de servicios (`Servicio`, `SesionPC`, `SesionConsola`, `Impresion`, `ConTiempo`).
 - Polimorfismo e interfaces de acceso a datos (`ServicioDAO`, `ClienteDAO`) con implementaciones MySQL (`ServicioDAOMySQL`, `ClienteDAOMySQL`).
+
+## Control de versiones y validación
+- Trabajo en ramas de características (`feature/...`) con fusión hacia `main`.
+- Verificación de compilación, conexión a MySQL (`ConexionBD` / `PruebaConexion`) y pruebas del flujo CRUD en JavaFX.
