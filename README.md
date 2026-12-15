@@ -21,3 +21,8 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 - `main-view.fxml` y `MainController`: vista principal y coordinación de acciones.
 - `servicio-form.fxml` y `ServicioFormController`: formulario de creación/edición de servicios.
 - `hello-view.fxml`, `HelloController`, `HelloApplication` y `Launcher`: arranque y vistas auxiliares.
+
+## Programación Orientada a Objetos (DOO)
+- Encapsulamiento de atributos y validación de datos en el modelo y controladores.
+- Herencia y especialización de servicios (`Servicio`, `SesionPC`, `SesionConsola`, `Impresion`, `ConTiempo`).
+- Polimorfismo e interfaces de acceso a datos (`ServicioDAO`, `ClienteDAO`) con implementaciones MySQL (`ServicioDAOMySQL`, `ClienteDAOMySQL`).
