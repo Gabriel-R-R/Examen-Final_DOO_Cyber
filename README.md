@@ -30,3 +30,7 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 ## Control de versiones y validación
 - Trabajo en ramas de características (`feature/...`) con fusión hacia `main`.
 - Verificación de compilación, conexión a MySQL (`ConexionBD` / `PruebaConexion`) y pruebas del flujo CRUD en JavaFX.
+
+## Manejo de errores y excepciones
+- Captura y propagación controlada de `SQLException` en la capa DAO/Repository.
+- Validación de entradas y retroalimentación al usuario desde los controladores JavaFX.
