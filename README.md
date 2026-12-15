@@ -34,3 +34,8 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 ## Manejo de errores y excepciones
 - Captura y propagación controlada de `SQLException` en la capa DAO/Repository.
 - Validación de entradas y retroalimentación al usuario desde los controladores JavaFX.
+
+## Estructura del repositorio
+- `src/main/java/com/example/cyber`: código fuente Java organizado por capas.
+- `src/main/resources/com/example/cyber`: archivos de interfaz `.fxml`.
+- `cyber.sql`: script de base de datos relacional para MySQL.
