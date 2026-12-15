@@ -16,3 +16,8 @@ Aplicación de escritorio desarrollada en Java con JavaFX y MySQL bajo arquitect
 ## Modelo y operaciones principales
 - Entidades de servicio y sesiones (`Servicio`, `SesionPC`, `SesionConsola`, `Impresion`, `ConTiempo`) y gestión de `Cliente`.
 - Operaciones CRUD y consulta de existencia de código mediante `ServicioDAO` / `ServicioDAOMySQL`, `ClienteDAO` / `ClienteDAOMySQL` y `CyberRepository`.
+
+## Interfaz JavaFX (MVC)
+- `main-view.fxml` y `MainController`: vista principal y coordinación de acciones.
+- `servicio-form.fxml` y `ServicioFormController`: formulario de creación/edición de servicios.
+- `hello-view.fxml`, `HelloController`, `HelloApplication` y `Launcher`: arranque y vistas auxiliares.
